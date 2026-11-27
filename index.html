@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy Birthday Misbah ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--pink:#f5a9c2;--rose:#d96f98;--ink:#684653;--cream:#fff8f7;--lav:#eee7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(145deg,#fff7f5,#fff0f6 48%,#f5efff);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#e9a5bd 1px,transparent 1px);background-size:24px 24px;z-index:-1}
+button{font:inherit;cursor:pointer;border:0}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 18px;position:relative;overflow:hidden}
+.hero-card{max-width:720px;width:100%;padding:clamp(28px,6vw,60px) 22px;background:#ffffffa8;border:1px solid #fff;border-radius:34px;box-shadow:0 22px 70px #c77b9b24;backdrop-filter:blur(12px);animation:rise 1s ease both}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:#bd7793;font-weight:700}.hero h1{font:600 clamp(3.2rem,12vw,7rem)/1 'Playfair Display',serif;margin:18px 0 12px;color:#b85f83}.hero h1 span{font-style:italic;color:#d889a7}.hero p{max-width:480px;margin:0 auto 25px;line-height:1.8;color:#866574}
+.pill,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,#e99bb8,#c9a9ec);color:white;font-weight:700;box-shadow:0 9px 22px #d58eae45;transition:.25s}.pill:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 13px 28px #d58eae55}
+.float{position:absolute;font-size:clamp(22px,4vw,42px);animation:drift 6s ease-in-out infinite;opacity:.8}.f1{top:12%;left:9%}.f2{top:19%;right:11%;animation-delay:1s}.f3{bottom:14%;left:13%;animation-delay:2s}.f4{bottom:17%;right:10%;animation-delay:3s}
+section{padding:78px 18px;max-width:1000px;margin:auto}.section-tag{text-align:center;text-transform:uppercase;letter-spacing:.2em;font-size:.7rem;color:#c17b98;font-weight:700}.section-title{text-align:center;font:600 clamp(2rem,7vw,3.5rem) 'Playfair Display',serif;color:#a95e7d;margin:10px 0 32px}
+.intro{text-align:center;max-width:650px;margin:-4px auto 32px;line-height:1.85;color:#896c79}
+.photo-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center}.photo{background:white;padding:12px 12px 42px;border-radius:18px;box-shadow:0 16px 40px #98647a20;transform:rotate(-2deg);transition:.3s}.photo:nth-child(2){transform:rotate(2deg);margin-top:48px}.photo:hover{transform:rotate(0) translateY(-6px)}.photo img{width:100%;height:430px;object-fit:cover;border-radius:11px;display:block}.photo:nth-child(2) img{height:340px;object-position:center 28%}.caption{text-align:center;font:italic 1.05rem 'Playfair Display',serif;margin-top:13px;color:#b36b88}
+.gift-wrap{text-align:center;background:#ffffffa8;border:1px solid white;border-radius:28px;padding:34px 20px;box-shadow:0 15px 45px #bd7c9820}.gift{font-size:100px;display:block;animation:bob 2s infinite;filter:drop-shadow(0 10px 10px #d78da555)}.gift.open{animation:pop .55s ease}.gift-note{min-height:52px;line-height:1.7;margin:12px auto 20px;max-width:540px}
+.letter{max-width:700px;margin:auto;background:#fffdfd;border:1px solid #f6dbe5;border-radius:8px 28px 28px 28px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 50px #ad71851c;position:relative}.letter:before{content:"♡";position:absolute;top:-20px;left:22px;background:#f5bfd1;color:white;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:24px}.letter p{line-height:2;margin:0 0 14px}.sign{font:italic 1.4rem 'Playfair Display',serif;color:#bf6d8e;text-align:right;margin-top:24px}
+.cake-area{text-align:center}.cake{font-size:100px;filter:drop-shadow(0 12px 12px #d78da544);animation:bob 2.5s infinite}.small{font-size:.9rem;color:#987989;line-height:1.7}
+footer{text-align:center;padding:35px 16px 28px;color:#ad7890;font-size:.86rem}footer strong{display:block;color:#b45f83;letter-spacing:.08em;margin-top:8px}
+.confetti{position:fixed;top:-20px;z-index:20;pointer-events:none;animation:fall linear forwards}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-18px) rotate(8deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes pop{50%{transform:scale(1.25) rotate(8deg)}}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+@media(max-width:650px){.photo-grid{grid-template-columns:1fr;max-width:440px;margin:auto;gap:22px}.photo,.photo:nth-child(2){transform:none;margin:0}.photo img,.photo:nth-child(2) img{height:auto;max-height:520px;object-fit:cover}.hero-card{border-radius:26px}.gift{font-size:82px}section{padding:62px 17px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">🦋</span><span class="float f4">♡</span>
+  <div class="hero-card">
+    <div class="eyebrow">A little celebration made with love</div>
+    <h1>Happy Birthday<br><span>Misbah</span> ♡</h1>
+    <p>Today is all about you — your smile, your kindness, and all the lovely little things that make you special.</p>
+    <a class="pill" href="#surprise">Open your surprise ✨</a>
+  </div>
+</header>
+
+<section id="memories">
+  <div class="section-tag">Little moments, big smiles</div>
+  <h2 class="section-title">A little photo corner ♡</h2>
+  <p class="intro">Two lovely memories, saved here in a tiny corner of the internet — just for your special day.</p>
+  <div class="photo-grid">
+    <div class="photo"><img src="misbah1.jpg" alt="Misbah photo one"><div class="caption">A beautiful memory ✿</div></div>
+    <div class="photo"><img src="misbah2.jpg" alt="Misbah photo two"><div class="caption">Keep shining, Misbah ♡</div></div>
+  </div>
+</section>
+
+<section id="surprise">
+  <div class="section-tag">A tiny surprise for you</div>
+  <h2 class="section-title">Something is waiting…</h2>
+  <div class="gift-wrap">
+    <span class="gift" id="gift">🎁</span>
+    <p class="gift-note" id="giftNote">There’s a little birthday surprise inside. Tap the button to open it!</p>
+    <button class="btn" id="openGift">Open my gift 💝</button>
+  </div>
+</section>
+
+<section id="wish">
+  <div class="section-tag">A note from the heart</div>
+  <h2 class="section-title">Dear Misbah 💌</h2>
+  <div class="letter">
+    <p>Wishing you a day filled with laughter, sweet surprises, and all the happiness you deserve.</p>
+    <p>May this new year of your life bring you beautiful memories, peaceful days, exciting opportunities, and countless reasons to smile. Keep being your wonderful self and keep shining in your own way.</p>
+    <p>Have the loveliest birthday ever. You deserve all the good things life has to offer! 🌷</p>
+    <div class="sign">With lots of duas & love ♡</div>
+  </div>
+</section>
+
+<section class="cake-area">
+  <div class="section-tag">Make a birthday wish</div>
+  <h2 class="section-title">A cake just for you 🎂</h2>
+  <div class="cake" id="cake">🎂</div>
+  <p class="small">Tap the cake to celebrate with a little shower of confetti!</p>
+  <button class="btn" id="celebrate">Celebrate Misbah ✨</button>
+</section>
+
+<footer>
+  Made with ♡ for Misbah
+  <strong>Made by Zaid FX💌</strong>
+  <div style="margin-top:10px;font-size:.75rem">© Birthday wishes • Keep this little page forever</div>
+</footer>
+<script>
+const gift=document.getElementById('gift'), note=document.getElementById('giftNote'), btn=document.getElementById('openGift');
+let opened=false;
+btn.addEventListener('click',()=>{opened=!opened;gift.textContent=opened?'💐':'🎁';gift.classList.remove('open');void gift.offsetWidth;gift.classList.add('open');note.textContent=opened?'Surprise, Misbah! You are appreciated more than words can say. May your days bloom with happiness, love and endless beautiful moments. 🌸':'There’s a little birthday surprise inside. Tap the button to open it!';btn.textContent=opened?'Close surprise ♡':'Open my gift 💝';if(opened)confetti(65)});
+function confetti(n=45){const symbols=['♡','✿','🌸','✨','🎀'];for(let i=0;i<n;i++){const el=document.createElement('span');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*18)+'px';el.style.animationDuration=(3+Math.random()*4)+'s';el.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),8000)}}
+document.getElementById('celebrate').addEventListener('click',()=>confetti(90));
+document.getElementById('cake').addEventListener('click',()=>confetti(55));
+</script>
+</body>
+</html>
